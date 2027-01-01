@@ -1,0 +1,13 @@
+team,skill,provider,model,month_requests,input_tokens_per_request,output_tokens_per_request,cached_share_of_input,static_prefix_tokens,cached_tokens_per_request_now,prefix_variants,quality_bar,current_pass_rate,latency_need_minutes,latency_class,traffic_pattern,month_cost_usd
+support-copilot,reply-draft,aws_bedrock,BR-LARGE,13557352,3789,319,0.601,2350,2279,6,0.93,0.97,1,interactive,global,135591.55
+support-copilot,case-summary,aws_bedrock,BR-SMALL,10174076,2503,179,0.301,1600,754,3,0.9,0.94,5,interactive,global,6922.53
+knowledge-search,answer-gen,aws_bedrock,BR-LARGE,6739336,6001,401,0.101,1200,607,4,0.95,0.97,1,interactive,global,150823.30
+knowledge-search,embed-index,azure_openai,AZ-EMBED,36044506,600,0,0.000,0,0,0,,,1440,offline,night,2811.27
+ticket-triage,classify,gcp_vertex,VX-FLASH,42296445,1505,20,0.501,760,754,2,0.97,0.98,1,interactive,global,14015.39
+ticket-triage,route,gcp_vertex,VX-FLASH,28873625,904,15,0.496,460,449,2,0.97,0.98,1,interactive,global,6019.83
+sales-assistant,email-draft,azure_openai,AZ-MINI,3031094,1980,401,0.201,450,397,8,0.9,0.95,1,interactive,us_business,1538.65
+sales-assistant,call-notes,azure_openai,AZ-LARGE,601430,9065,706,0.101,4500,914,5,0.9,0.95,30,within the hour,us_business,17189.49
+voice-insights,call-summary,gcp_vertex,VX-PRO,3284820,11959,799,0.054,700,641,2,0.92,0.96,60,within the hour,us_business,73376.24
+dev-productivity,code-review-bot,aws_bedrock,BR-LARGE,277897,15082,897,0.301,5000,4540,12,0.9,0.95,10,interactive,dev,12908.32
+dev-productivity,test-gen,azure_openai,AZ-LARGE,224083,6023,1505,0.200,3000,1206,40,0.85,0.93,1440,offline,dev,6408.38
+data-science,eval-runs,gcp_vertex,VX-PRO,143756,7967,503,0.000,0,0,0,,,1440,offline,dev,2154.99

@@ -1,0 +1,7 @@
+step,monthly_cost_usd
+January baseline (clean run rate),429759.94
+after routing,395318.13
+after trim,368586.62
+after caching,355867.30
+after batch,350179.98
+after commitments (monthly term),337246.62
