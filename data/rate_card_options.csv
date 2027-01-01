@@ -1,0 +1,8 @@
+provider,model,cache_write_multiplier,cache_ttl_minutes,batch_discount,batch_turnaround_minutes
+aws_bedrock,BR-LARGE,1.25,5,0.5,1440
+aws_bedrock,BR-SMALL,1.25,5,0.5,1440
+azure_openai,AZ-LARGE,1.0,5,0.5,1440
+azure_openai,AZ-MINI,1.0,5,0.5,1440
+azure_openai,AZ-EMBED,1.0,0,0.5,1440
+gcp_vertex,VX-PRO,1.0,60,0.5,1440
+gcp_vertex,VX-FLASH,1.0,60,0.5,1440

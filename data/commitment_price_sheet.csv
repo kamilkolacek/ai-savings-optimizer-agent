@@ -1,0 +1,11 @@
+provider,model,term,capacity_itpm_per_unit,min_units,usd_per_unit_hour,note
+aws_bedrock,BR-LARGE,monthly,50000,1,6.300,illustrative provisioned-throughput price for a fictional contract
+aws_bedrock,BR-LARGE,1-year,50000,1,5.355,illustrative provisioned-throughput price for a fictional contract
+aws_bedrock,BR-SMALL,monthly,200000,1,1.800,illustrative provisioned-throughput price for a fictional contract
+aws_bedrock,BR-SMALL,1-year,200000,1,1.530,illustrative provisioned-throughput price for a fictional contract
+azure_openai,AZ-LARGE,monthly,10000,5,0.900,illustrative provisioned-throughput price for a fictional contract
+azure_openai,AZ-LARGE,1-year,10000,5,0.765,illustrative provisioned-throughput price for a fictional contract
+gcp_vertex,VX-PRO,monthly,40000,1,1.800,illustrative provisioned-throughput price for a fictional contract
+gcp_vertex,VX-PRO,1-year,40000,1,1.530,illustrative provisioned-throughput price for a fictional contract
+gcp_vertex,VX-FLASH,monthly,200000,1,2.160,illustrative provisioned-throughput price for a fictional contract
+gcp_vertex,VX-FLASH,1-year,200000,1,1.836,illustrative provisioned-throughput price for a fictional contract

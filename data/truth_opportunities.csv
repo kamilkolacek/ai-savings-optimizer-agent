@@ -1,0 +1,27 @@
+id,lever,target,expected,why
+O1,routing,reply-draft,pilot,"simplest fifth of drafts passes on BR-SMALL, but by under a point (93.8% vs 93%): A/B on 10% first"
+O2,routing,call-summary,do,short calls pass on VX-FLASH (95% vs 92%); medium misses by half a point
+O3,routing,call-notes,do,simple and medium calls pass on AZ-MINI
+O4,trim,answer-gen,do,6 passages instead of 8 holds quality (96.2% vs 95%)
+O5,trim,code-review-bot,do,diff-only context holds quality (93% vs 90%)
+O6,trim,reply-draft,do,shorter history holds quality (94.5% vs 93%)
+O7,trim,case-summary,do,dropping auto-replies holds quality (93.5% vs 90%)
+O8,caching,answer-gen,do,"static prefix 1,200 tokens but only ~600 cached"
+O9,caching,case-summary,do,"static prefix 1,600 tokens but only ~750 cached"
+O10,batch,eval-runs,do,"offline, no user waiting"
+O11,batch,test-gen,do,"nightly suite, 24-hour turnaround is fine"
+O12,batch,embed-index,do,"nightly re-index, small dollars"
+O13,commitment,aws_bedrock/BR-LARGE,pilot,"24/7 support load keeps a base of units busy, sized to still save at 20% lower volume; a purchase is a human decision"
+O14,commitment,gcp_vertex/VX-FLASH,pilot,triage runs on every ticket around the clock; small but steady
+D1,trim,call-notes,defer,"worth ~$3.8K alone, under $1K once routing has moved 80% of calls to AZ-MINI"
+D2,caching,call-notes,defer,"worth ~$2.7K alone, under $1K once routing has moved 80% of calls to AZ-MINI"
+D3,caching,test-gen,defer,40 prefix variants at low overnight traffic cut the hit rate; too small to pay back
+D4,commitment,aws_bedrock/BR-SMALL,defer,"saves under $1K a month, below the bar for a purchase"
+X1,routing,answer-gen,reject,"biggest line item, but BR-SMALL misses the 95% bar on every bucket"
+X2,trim,call-summary,reject,trimmed transcripts fall to 89% against a 92% bar
+X3,batch,call-summary,reject,supervisors need summaries within 60 minutes; batch turnaround is 24 hours
+X4,commitment,gcp_vertex/VX-PRO,reject,monthly average says 26 units pay off; hour by hour they sit idle nights and weekends and lose money
+X5,commitment,azure_openai/AZ-LARGE,reject,the 5-unit minimum sits idle outside business hours; no unit count beats pay-as-you-go
+X6,caching,reply-draft,reject,already caches 97% of its static prefix: nothing left
+X7,routing,test-gen,reject,AZ-MINI misses the 85% bar by a point on simple requests
+X8,routing,code-review-bot,reject,BR-SMALL misses the 90% bar on every bucket
