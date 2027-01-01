@@ -1,0 +1,2 @@
+figure,value_usd,source,window_start,window_end,note
+January 2027 AI spend if the anomaly agent's running issues are fixed,429759.94,"ai-spend-anomaly-agent, answer_key_vp_summary.csv",2026-10-26,2026-11-22,the optimizer scales the clean window's workload pro rata to this figure

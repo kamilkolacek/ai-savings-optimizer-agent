@@ -1,0 +1,13 @@
+figure,value
+January baseline (clean run rate),429759.94
+"Optimized January cost, every recommendation in place",337246.62
+"Monthly saving, all recommendations",92513.32
+Share of baseline,0.2153
+Annual saving at January volume,1110159.87
+"Monthly saving, do-now items only",66627.62
+"Monthly saving, pilots (including the commitment purchase)",25885.70
+Opportunities recommended,14
+Opportunities deferred,6
+Opportunities rejected,12
+One-time engineering cost of the recommendations,67000.00
+Standalone sum of the recommendations (overstated),96568.34

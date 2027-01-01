@@ -1,0 +1,6 @@
+pool,payg_monthly_usd,min_units,peak_units_needed,best_units_monthly,monthly_term_saving_usd,utilization,breakeven_utilization,best_units_1yr,one_year_term_saving_usd,naive_units,naive_saving_usd,saving_if_volume_20pct_lower_usd
+aws_bedrock/BR-LARGE,247466.45,1,103.0,21,10282.66,0.773,0.700,33,29795.46,37,74040.05,7564.29
+aws_bedrock/BR-SMALL,6376.09,1,7.9,2,791.54,0.777,0.600,3,1360.45,3,2358.49,689.55
+azure_openai/AZ-LARGE,5660.15,5,21.6,0,0.00,0.000,0.600,0,0.00,5,2312.15,
+gcp_vertex/VX-FLASH,23901.23,1,25.1,7,2650.70,0.741,0.600,7,4338.09,9,9437.87,1559.07
+gcp_vertex/VX-PRO,58830.54,1,102.4,0,0.00,0.000,0.600,1,239.37,26,24011.34,

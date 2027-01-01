@@ -1,0 +1,37 @@
+lever,target,gate,quality_margin_pts,standalone_monthly_saving_usd,why
+routing,answer-gen,fail,-2.0,0.00,BR-SMALL misses the 95% bar on every bucket (best 93.0%)
+routing,call-notes,pass,1.5,10809.80,simple and medium requests to AZ-MINI
+routing,call-summary,pass,3.0,10679.68,simple requests to VX-FLASH
+routing,code-review-bot,fail,-4.0,0.00,BR-SMALL misses the 90% bar on every bucket (best 86.0%)
+routing,reply-draft,pass,0.8,12952.33,simple requests to BR-SMALL
+routing,test-gen,fail,-1.0,0.00,AZ-MINI misses the 85% bar on every bucket (best 84.0%)
+trim,answer-gen,pass,1.2,15163.51,retrieve 6 passages instead of 8
+trim,call-notes,pass,2.5,3758.94,cap CRM history at the 3 most recent calls
+trim,call-summary,fail,-3.0,0.00,drop filler words and silences from transcripts: 89.0% against a 92% bar
+trim,case-summary,pass,3.5,763.06,drop auto-reply and signature messages
+trim,code-review-bot,pass,3.0,2501.07,"send the diff and touched files only, not the whole module"
+trim,reply-draft,pass,1.5,10168.01,"keep the last 6 ticket messages, not the whole thread"
+caching,answer-gen,pass,,10781.70,caches 51% of the achievable static prefix
+caching,call-notes,pass,,2671.36,caches 20% of the achievable static prefix
+caching,call-summary,pass,,262.12,caches 92% of the achievable static prefix
+caching,case-summary,pass,,1937.61,caches 47% of the achievable static prefix
+caching,classify,fail,,0.00,caches 99% of the achievable static prefix
+caching,code-review-bot,fail,,0.00,caches 96% of the achievable static prefix
+caching,email-draft,pass,,11.93,caches 89% of the achievable static prefix
+caching,embed-index,fail,,0.00,no static prefix
+caching,eval-runs,fail,,0.00,no static prefix
+caching,reply-draft,fail,,0.00,caches 97% of the achievable static prefix
+caching,route,fail,,0.00,caches 98% of the achievable static prefix
+caching,test-gen,pass,,306.29,caches 54% of the achievable static prefix
+batch,answer-gen,fail,,0.00,needs results within 1 min; batch turnaround 1440 min
+batch,call-notes,fail,,0.00,needs results within 30 min; batch turnaround 1440 min
+batch,call-summary,fail,,0.00,needs results within 60 min; batch turnaround 1440 min
+batch,case-summary,fail,,0.00,needs results within 5 min; batch turnaround 1440 min
+batch,classify,fail,,0.00,needs results within 1 min; batch turnaround 1440 min
+batch,code-review-bot,fail,,0.00,needs results within 10 min; batch turnaround 1440 min
+batch,email-draft,fail,,0.00,needs results within 1 min; batch turnaround 1440 min
+batch,embed-index,pass,,1405.64,needs results within 1440 min; batch turnaround 1440 min
+batch,eval-runs,pass,,1077.49,needs results within 1440 min; batch turnaround 1440 min
+batch,reply-draft,fail,,0.00,needs results within 1 min; batch turnaround 1440 min
+batch,route,fail,,0.00,needs results within 1 min; batch turnaround 1440 min
+batch,test-gen,pass,,3204.19,needs results within 1440 min; batch turnaround 1440 min

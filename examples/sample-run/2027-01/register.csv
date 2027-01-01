@@ -1,0 +1,33 @@
+rank,lever,target,recommendation,stacked_monthly_saving_usd,standalone_monthly_saving_usd,annual_saving_usd,quality_margin_pts,engineering_days,one_time_cost_usd,payback_months,approver,why
+1,trim,answer-gen,do,15163.51,15163.51,181962.06,1.2,5,5000,0.33,skill owner + quality sign-off,retrieve 6 passages instead of 8
+2,routing,reply-draft,pilot,12952.33,12952.33,155427.99,0.8,15,15000,1.16,skill owner + quality sign-off,simple requests to BR-SMALL
+3,routing,call-notes,do,10809.80,10809.80,129717.59,1.5,8,8000,0.74,skill owner + quality sign-off,simple and medium requests to AZ-MINI
+4,caching,answer-gen,do,10781.70,10781.70,129380.46,,3,3000,0.28,skill owner,caches 51% of the achievable static prefix
+5,routing,call-summary,do,10679.68,10679.68,128156.15,3.0,12,12000,1.12,skill owner + quality sign-off,simple requests to VX-FLASH
+6,commitment,aws_bedrock/BR-LARGE,pilot,10282.66,12409.22,123391.97,,2,2000,0.19,finance + provider management (purchase),"21 units, 77% used (break-even 70%); 1-year term: 33 units save 29,795.46"
+7,trim,reply-draft,do,8303.88,10168.01,99646.53,1.5,3,3000,0.36,skill owner + quality sign-off,"keep the last 6 ticket messages, not the whole thread"
+8,batch,test-gen,do,3204.19,3204.19,38450.26,,4,4000,1.25,skill owner,needs results within 1440 min; batch turnaround 1440 min
+9,commitment,gcp_vertex/VX-FLASH,pilot,2650.70,2715.03,31808.42,,2,2000,0.75,finance + provider management (purchase),"7 units, 74% used (break-even 60%); 1-year term: 7 units save 4,338.09"
+10,trim,code-review-bot,do,2501.07,2501.07,30012.86,3.0,4,4000,1.60,skill owner + quality sign-off,"send the diff and touched files only, not the whole module"
+11,caching,case-summary,do,1937.61,1937.61,23251.33,,2,2000,1.03,skill owner,caches 47% of the achievable static prefix
+12,batch,embed-index,do,1405.64,1405.64,16867.64,,3,3000,2.13,skill owner,needs results within 1440 min; batch turnaround 1440 min
+13,batch,eval-runs,do,1077.49,1077.49,12929.94,,2,2000,1.86,skill owner,needs results within 1440 min; batch turnaround 1440 min
+14,trim,case-summary,do,763.06,763.06,9156.67,3.5,2,2000,2.62,skill owner + quality sign-off,drop auto-reply and signature messages
+,trim,call-notes,defer,932.22,3758.94,,2.5,3,3000,3.22,skill owner + quality sign-off,cap CRM history at the 3 most recent calls
+,caching,call-notes,defer,651.46,2671.36,,,2,2000,3.07,skill owner,caches 21% of the achievable static prefix
+,caching,test-gen,defer,306.29,306.29,,,2,2000,6.53,skill owner,caches 54% of the achievable static prefix
+,caching,call-summary,defer,202.36,262.12,,,2,2000,9.88,skill owner,caches 92% of the achievable static prefix
+,caching,email-draft,defer,11.93,11.93,,,2,2000,167.64,skill owner,caches 89% of the achievable static prefix
+,commitment,aws_bedrock/BR-SMALL,defer,791.54,899.47,,,2,2000,2.53,finance + provider management (purchase),"2 units, 78% used (break-even 60%); 1-year term: 3 units save 1,360.45"
+,routing,answer-gen,reject,0.00,0.00,,-2.0,15,15000,,skill owner + quality sign-off,BR-SMALL misses the 95% bar on every bucket (best 93.0%)
+,routing,code-review-bot,reject,0.00,0.00,,-4.0,10,10000,,skill owner + quality sign-off,BR-SMALL misses the 90% bar on every bucket (best 86.0%)
+,routing,test-gen,reject,0.00,0.00,,-1.0,8,8000,,skill owner + quality sign-off,AZ-MINI misses the 85% bar on every bucket (best 84.0%)
+,trim,call-summary,reject,0.00,0.00,,-3.0,4,4000,,skill owner + quality sign-off,drop filler words and silences from transcripts: 89.0% against a 92% bar
+,caching,classify,reject,0.00,0.00,,,1,1000,,skill owner,caches 99% of the achievable static prefix
+,caching,code-review-bot,reject,0.00,0.00,,,2,2000,,skill owner,caches 96% of the achievable static prefix
+,caching,reply-draft,reject,0.00,0.00,,,2,2000,,skill owner,caches 97% of the achievable static prefix
+,caching,route,reject,0.00,0.00,,,1,1000,,skill owner,caches 98% of the achievable static prefix
+,batch,call-notes,reject,0.00,0.00,,,0,0,,skill owner,needs results within 30 min; batch turnaround 1440 min
+,batch,call-summary,reject,0.00,0.00,,,4,4000,,skill owner,needs results within 60 min; batch turnaround 1440 min
+,commitment,gcp_vertex/VX-PRO,reject,0.00,157.08,,,2,2000,,finance + provider management (purchase),"monthly average says 26 units saving 24,011.34; hour by hour no unit count beats pay-as-you-go (minimum 1 unit)"
+,commitment,azure_openai/AZ-LARGE,reject,0.00,0.00,,,2,2000,,finance + provider management (purchase),"monthly average says 5 units saving 2,312.15; hour by hour no unit count beats pay-as-you-go (minimum 5 units)"

@@ -1,0 +1,13 @@
+team,skill,provider,model,window_requests,window_input_tokens,window_cached_input_tokens,window_output_tokens,window_cost_usd,month_cost_usd,share_of_baseline
+knowledge-search,answer-gen,aws_bedrock,BR-LARGE,5543997,33267573539,3367840289,2224173857,124072.16,150823.30,0.3509
+support-copilot,reply-draft,aws_bedrock,BR-LARGE,11152719,42261276317,25411925135,3558026169,111542.02,135591.55,0.3155
+voice-insights,call-summary,gcp_vertex,VX-PRO,2702200,32315492528,1731232588,2159034637,60361.68,73376.24,0.1707
+sales-assistant,call-notes,azure_openai,AZ-LARGE,494756,4484850178,452366688,349397042,14140.64,17189.49,0.0400
+ticket-triage,classify,gcp_vertex,VX-FLASH,34794433,52381932077,26224560430,686185136,11529.52,14015.39,0.0326
+dev-productivity,code-review-bot,aws_bedrock,BR-LARGE,228607,3447756334,1037806747,205174499,10618.81,12908.32,0.0300
+support-copilot,case-summary,aws_bedrock,BR-SMALL,8369526,20951949249,6307054423,1500638636,5694.70,6922.53,0.0161
+dev-productivity,test-gen,azure_openai,AZ-LARGE,184338,1110232983,222372042,277412265,5271.74,6408.38,0.0149
+ticket-triage,route,gcp_vertex,VX-FLASH,23752384,21483888755,10656284727,361841016,4952.11,6019.83,0.0140
+knowledge-search,embed-index,azure_openai,AZ-EMBED,29651385,17789577825,0,0,2312.65,2811.27,0.0065
+data-science,eval-runs,gcp_vertex,VX-PRO,118258,942103724,0,59513477,1772.76,2154.99,0.0050
+sales-assistant,email-draft,azure_openai,AZ-MINI,2493477,4936600698,989895028,999161363,1265.74,1538.65,0.0036

@@ -1,0 +1,7 @@
+skill,recipe,input_tokens_removed_per_request,pass_rate_after
+answer-gen,retrieve 6 passages instead of 8,750,0.962
+reply-draft,"keep the last 6 ticket messages, not the whole thread",250,0.945
+case-summary,drop auto-reply and signature messages,300,0.935
+call-notes,cap CRM history at the 3 most recent calls,2500,0.925
+call-summary,drop filler words and silences from transcripts,3000,0.890
+code-review-bot,"send the diff and touched files only, not the whole module",3000,0.930
